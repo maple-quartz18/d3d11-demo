@@ -1,0 +1,2 @@
+ 7600 /Applications/Cr /Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winewrapper.exe --run -- /Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/d3d11-demo.exe --seconds 8 --output experimental-profile 
+ 7624 Z:\Volumes\Lexar Z:\Volumes\LexarSSD\Bottles\wined3dmetal\d3d11-demo\d3d11-demo.exe --seconds 8 --output experimental-profile 

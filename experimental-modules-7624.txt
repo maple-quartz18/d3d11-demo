@@ -1,0 +1,301 @@
+p7624
+fcwd
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/l_intl.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/apisetschema.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/locale.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_1252.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_437.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/sortdefault.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/normnfc.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_20127.nls
+ftxt
+n/private/tmp/.wine-501/server-1000018-b777/tmpmap-6d45c110
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_10000.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_10003.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_10001.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_10008.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_10002.nls
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/nls/c_10005.nls
+ftxt
+n/Volumes/LexarSSD/Bottles/WINE11/drive_c/windows/resources/themes/Thallos/Thallos.msstyles
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/opengl32.dll
+ftxt
+n/private/tmp/.wine-501/server-1000018-b777/tmpmap-9e2e7695
+ftxt
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/d3d11-demo.exe
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/T/winetemp-27807246-33568-1794296896-0/d3d11-demo.exe
+ftxt
+n/usr/libexec/rosetta/runtime
+ftxt
+n/Library/Apple/usr/libexec/oah/libRosettaRuntime
+ftxt
+n/private/var/db/diagnostics/logd/.plist-cache.8wz3FuJs
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-unix/ntdll.so
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/8f73ad0227237155a6fab4da418bef03dec27e5f77b98a1669cc0d19546191e4/ntdll.so.aot
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-unix/cxcompatdb.so
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/d8715c59ec7f0c13b3fa95924726302a9622b9f7b89bd76713fa76044935294a/cxcompatdb.so.aot
+ftxt
+n/System/Library/CoreServices/SystemVersion.bundle/zh_CN.lproj/SystemVersion.strings
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/x86_64/libgmp.10.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/106a46b06d87f1764ed17fadcbcf7da9a0f9c61c62cae3f487573b24e7741c68/libgmp.10.dylib.aot
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/apple_gptk/external/libd3dshared.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/e9420ec9d268512bd98010431cb0d7c7bac44e211ab0025c88539f9d66401a30/libd3dshared.dylib.aot
+ftxt
+n/System/Library/CoreServices/SystemAppearance.bundle/Contents/Resources/FauxVibrantDark.car
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/x86_64/libgnutls.30.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/6881ae90859960dc032f9b44cee1c71365aeb176bfcdec374930f9eabcafa7c7/libgnutls.30.dylib.aot
+ftxt
+n/private/var/db/timezone/tz/2026f.1.0/icutz/icutz44l.dat
+ftxt
+n/private/var/db/analyticsd/events.allowlist
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-unix/winemac.so
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/b70e85f87ef82a86c7bd8356bf3f65f1dabf62196b48b272dd6854a06d9987e7/winemac.so.aot
+ftxt
+n/System/Library/CoreServices/SystemAppearance.bundle/Contents/Resources/SystemAppearance.car
+ftxt
+n/usr/lib/libobjc-trampolines.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/3abc22aa437025e50fdcae5d058dcd3ff8ece9c3a9c56fa6764fafb13776e608/libobjc-trampolines.dylib.aot
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/fonts/vgasys.fon
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/share/wine/fonts/coure.fon
+ftxt
+n/System/Library/Input Methods/SCIM.app/Contents/PlugIns/SCIM_Extension.appex/Contents/Resources/InfoPlist.loctable
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-unix/win32u.so
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/fe5a8bc9dfe84c0c5bcd4229092eade845c245fd452cc6fd2e44df938c1a1629/win32u.so.aot
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/x86_64/libfreetype.6.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/7b795faca6a23d537df4bc62170a6af47357e96d6ac243ada4020a3f94cfb880/libfreetype.6.dylib.aot
+ftxt
+n/usr/share/icu/icudt78l.dat
+ftxt
+n/System/Library/CoreServices/SystemAppearance.bundle/Contents/Resources/DarkAqua.car
+ftxt
+n/System/Library/CoreServices/SystemAppearance.bundle/Contents/Resources/VibrantDark.car
+ftxt
+n/System/Library/Caches/com.apple.IntlDataCache.le.kbdx
+ftxt
+n/Applications/CrossOver Preview.app/Contents/Resources/exeIcon.icns
+ftxt
+n/System/Library/Keyboard Layouts/AppleKeyboardLayouts.bundle/Contents/Resources/AppleKeyboardLayouts-L.dat
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/0/com.apple.LaunchServices.dv/com.apple.LaunchServices-35651614-v2.csstore
+ftxt
+n/System/Library/AssetsV2/com_apple_MobileAsset_Font8/f14049099a04e570b893c01d9a4cd71f87c9e8d8.asset/AssetData/Lantinghei.ttc
+ftxt
+n/System/Library/Keyboard Layouts/AppleKeyboardLayouts.bundle/Contents/Resources/InfoPlist.loctable
+ftxt
+n/Library/Fonts/Windows/Arial.TTF
+ftxt
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental/D3DMetal.framework/Versions/A/Resources/libdxccontainer.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/bc2201a81a0f3752458a75b07c3cd0d8eb2695d5978b97e7637c8ddd0329dab6/libdxccontainer.dylib.aot
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/bytecode_cache.bin
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/rootsignature_cache.bin
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/stage_cache.bin
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/pipeline_cache.bin
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-unix/opengl32.so
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/93b2636445fb3b107b81f20c4daf68e95032a3cfbfcf830b5265fbe4f26a0df5/opengl32.so.aot
+ftxt
+n/System/Volumes/Preboot/Cryptexes/Rosetta/usr/lib/libMetalMetricsInterpose.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/a4b6c75a7b6423e00f729bbaa5ced82bfcf6957810fb2abd36857426da1bfe85/libMetalMetricsInterpose.dylib.aot
+ftxt
+n/System/Volumes/Preboot/Cryptexes/Rosetta/usr/lib/libMTLHud.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/d89996a3f1eb34f45d4eeb065a95c1db3f4a1f1c569a45b62df8fc024889b774/libMTLHud.dylib.aot
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/16777235_451/functions.data
+ftxt
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental/D3DMetal.framework/Versions/A/D3DMetal
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/b3132be22ad81beb35eeb2b85e7b41424839e360421f99bd0a2197a15f9b6f15/D3DMetal.aot
+ftxt
+n/System/Library/CoreServices/SystemAppearance.bundle/Contents/Resources/Aqua.car
+ftxt
+n/System/Library/Fonts/SFNS.ttf
+ftxt
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental/D3DMetal.framework/Versions/A/Resources/libmetalirconverter.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/480fea757da2c0ebfc0a6b05f6b3dd41bf2a7a77ab1c7249e75c98b2173b6e90/libmetalirconverter.dylib.aot
+ftxt
+n/System/Library/Extensions/AGXMetalG18G.bundle/Contents/Resources/ds.binary.metallib.g18g-a0
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/x86_64/libMoltenVK.dylib
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/1da0e70e0e6c96d165b1bdbb11a67d7d327017a92f71916804148e97289348e5/libMoltenVK.dylib.aot
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/T/payload-59a91a.bin
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/T/payload-7eceda.bin
+ftxt
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/32024/libraries.data
+ftxt
+n/usr/lib/dyld
+ftxt
+n/private/var/db/oah/9f09f421f8eeba7c001c5502396088ff929261b573229b32a3f0c86a7f08eb53/a877dd8e6add78f86f7ac0f9cd77e0b5e7862f8f9a1efc5ad14b6cd9bcd23d90/dyld.aot
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/apple_gptk/wine/x86_64-windows/nvngx.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/uxtheme.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/winemac.drv
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/apple_gptk/wine/x86_64-windows/dxgi.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/libvkd3d-utils-1.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/libvkd3d-shader-1.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/libvkd3d-1.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/wined3d.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/d3dcompiler_47.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/apple_gptk/wine/x86_64-windows/d3d11.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/imm32.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/win32u.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/gdi32.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/user32.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/msvcrt.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/ucrtbase.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/sechost.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/advapi32.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/kernelbase.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/kernel32.dll
+ftxt
+n/Applications/CrossOver Preview.app/Contents/SharedSupport/CrossOver/lib/wine/x86_64-windows/ntdll.dll
+ftxt
+n/System/Volumes/Preboot/Cryptexes/Rosetta/System/Library/dyld/dyld_shared_cache_x86_64
+f0
+n/dev/null
+f1
+n/dev/null
+f2
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental-profile-console.log
+f3
+n->0xde3c388670e769e6
+f4
+n->0x7f3c28953f36b5a1
+f5
+n->0x405fc22148e21e1b
+f6
+n->0x20294f7a9d9a5ad8
+f7
+n->0xfea8b6a835e1d712
+f8
+n/dev/null
+f9
+n->0x477cd7af3f8ea34e
+f10
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo
+f11
+n->0x1cfbb8437203aa49
+f12
+n->0xb23016263872f7a2
+f13
+n/dev/null
+f14
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental-profile-console.log
+f15
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental-profile-console.log
+f16
+n->0x977b9be926721c06
+f17
+n->0x9f0bb671dd10a07d
+f18
+n->0x48a2803ed1d14b7c
+f19
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental-profile.log
+f20
+n->0xb943df91d86aa914
+f21
+n->0x9383554bc8236166
+f22
+n->0x7e363eea5ae9ac43
+f23
+n->0xec1e1856b80f9044
+f24
+n->0xaec92e32bc7d6135
+f25
+n->0x2ecedc5475c9868e
+f26
+n->0xaed292b342874088
+f27
+n->0xe4c965ecd337e275
+f28
+ncount=1, state=0x8
+f29
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/version.bin
+f30
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/16777235_451/functions.data
+f31
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/bytecode_cache.bin
+f32
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/16777235_451/functions.list
+f33
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/rootsignature_cache.bin
+f34
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/stage_cache.bin
+f35
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/MTLGPUFamilyApple10_0/pipeline_cache.bin
+f36
+n/Volumes/LexarSSD/Bottles/wined3dmetal/d3d11-demo/experimental/D3DMetal.framework/Versions/A/Resources/default.metallib
+f37
+n/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSCore.framework/Versions/A/Resources/default.metallib
+f38
+n/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/Frameworks/MPSNDArray.framework/Versions/A/Resources/default.metallib
+f39
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/32024/libraries.data
+f40
+n/private/var/folders/pj/pmvfnh412s70xx88r_ynh0dm0000gn/C/d3dm/d3d11-demo.exe/shaders.cache/32024/libraries.list
